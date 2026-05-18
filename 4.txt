@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+class account
+{
+    public:
+    string name;
+    int Acno;
+    float balance;
+};
+int main()
+{
+    account a;
+    cout << "enter name:";
+    cin >> a.name;
+    cout << "enter account number:";
+    cin >> a.Acno;
+    cout << "enter your balance:";
+    cin >> a.balance;
+    cout << a.name << endl << a.Acno<<endl <<a.balance;
+}

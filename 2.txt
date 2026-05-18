@@ -1,0 +1,28 @@
+#include <iostream>
+using namespace std;
+class school
+{
+    public:
+    string distict;
+    string village;
+    string name;
+    int totalstd;
+    int totalteach;
+};
+  int main()
+  {
+      school s;
+      cout << "enter distict name :";
+      cin >> s.distict;
+      cout << "enter village name :";
+      cin >> s.village;
+      cout << "enter school name :";
+      cin >> s.name;
+      cout << "enter total student:";
+      cin >> s.totalstd;
+      cout << "enter total teacher:";
+      cin >> s.totalteach;
+      
+      cout << "school details are...... \n";
+      cout << s.distict<< endl << s.village << endl << s.name<< endl <<s.totalstd << endl<< s.totalteach << endl;
+  }
